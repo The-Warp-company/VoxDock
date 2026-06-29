@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Build output
+build/
+dist/
+backups/
+*.egg-info/
+
+# Packaged installers and hashes belong in GitHub Releases, not Git history.
+installer/*.exe
+installer/*.sha256.txt
+
+# Bundled Whisper model cache used during packaging.
+build_assets/models/
+
+# Local design/prototype scratch files from product iteration.
+prototypes/
+whisper_widget_specification.md
+whisper_widget_ui_mockup.*
+whisper_widget_ui_prototype.html
+
+# Local editor and OS files
+.idea/
+.vscode/
+*.code-workspace
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Local runtime data
+*.db
+*.sqlite
+*.sqlite3

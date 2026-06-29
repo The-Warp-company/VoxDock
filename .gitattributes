@@ -1,0 +1,9 @@
+* text=auto
+
+*.yml text eol=lf
+*.yaml text eol=lf
+*.py text eol=lf
+*.qss text eol=lf
+*.md text eol=lf
+*.toml text eol=lf
+*.iss text eol=crlf
