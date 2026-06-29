@@ -4,6 +4,18 @@
 
 It captures microphone audio, transcribes it locally with Whisper through `faster-whisper`, lets you edit and copy the current transcript, and keeps a private SQLite clipboard history. It does not require an OpenAI API key or a cloud transcription API.
 
+## Download
+
+For normal Windows users, download the installer from the latest GitHub Release:
+
+**[Download VoxDock for Windows](https://github.com/The-Warp-company/VoxDock/releases/download/v0.11.2/VoxDockSetup-0.11.2.exe)**
+
+You can also open the full release page:
+
+**[VoxDock 0.11.2 Release](https://github.com/The-Warp-company/VoxDock/releases/tag/v0.11.2)**
+
+The green GitHub **Code > Download ZIP** button downloads the source code, not the Windows installer.
+
 ## Features
 
 - Floating Windows desktop dock with full, medium, and minimized modes.
@@ -28,7 +40,7 @@ See [docs/PRIVACY.md](docs/PRIVACY.md) for more detail.
 
 ## Install
 
-Download the latest `VoxDockSetup-<version>.exe` from GitHub Releases.
+Download the latest `VoxDockSetup-<version>.exe` from [GitHub Releases](https://github.com/The-Warp-company/VoxDock/releases).
 
 Installer builds are intentionally not committed to the source repository because they are large binary artifacts. Release assets should include:
 
